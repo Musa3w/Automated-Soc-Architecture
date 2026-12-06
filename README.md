@@ -1,9 +1,9 @@
 # Enterprise SOC & Automated Threat Response Architecture (SOAR)
 
-## 📌 Project Overview
+## Project Overview
 This is a full self-hosted SOAR playbook designed to automate Level 1 SOC workflows. Running on Debian, this architecture can ingest Wazuh alerts, enrich them with threat intelligence, utilize Gemini AI for triage, and promote validated threats to TheHive while alerting SOC team members. This automated approach reduces alert fatigue and minimizes Incident Response times.
 
-## 🏗 Full Architecture & Workflow
+## Full Architecture & Workflow
 ![Full Architecture](architecture.png)
 
 ### 1. Ingestion & Filtering
@@ -60,7 +60,7 @@ The automated workflow successfully executes and delivers real-time, actionable 
 **Email Notification Delivered:**
 ![Email Alert Success](email-alert.png)
 
-## 🛠 Technologies Used
+## Technologies Used
 * **SIEM / Endpoint Security:** Wazuh
 * **Incident Response Platform:** TheHive 5
 * **Automation Engine:** n8n (Self-hosted on Debian)
@@ -68,7 +68,7 @@ The automated workflow successfully executes and delivers real-time, actionable 
 * **AI Engine:** Google Gemini 2.0 Flash API
 * **Notifications:** Telegram API, Brevo SMTP (`info@projectcyber.online`)
 
-## 🚀 System Implementation Guidelines
+## System Implementation Guidelines
 Since this workflow contains sensitive API integrations, the source JSON has been excluded from this public repository for security purposes. To implement this architecture in your own environment:
 
 1. **Environment Setup:** Deploy a self-hosted **n8n** instance on a Debian-based server.
@@ -81,7 +81,7 @@ Since this workflow contains sensitive API integrations, the source JSON has bee
 
 *This modular approach allows for rapid scaling and customization according to your organization's specific threat landscape.*
 
-## 👤 Author
+## Author
 **Anar Musayev**
 * [GitHub Profile](https://github.com/Musa3w)
 * [LinkedIn Profile](https://www.linkedin.com/in/anarmusayev-/)
